@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuidados com Pets</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #fefefe;
+            color: #333;
+        }
+
+        header {
+            background: #ff7f50;
+            padding: 25px;
+            text-align: center;
+            color: white;
+        }
+
+        nav {
+            background: #ffa47a;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: url('https://i.imgur.com/OT5YdJt.jpg') center/cover no-repeat;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        .section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            color: #ff7f50;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        footer {
+            background: #ff7f50;
+            padding: 15px;
+            text-align: center;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Cuidados com Pets 🐶🐱</h1>
+        <p>Dicas essenciais para manter seu companheiro saudável e feliz!</p>
+    </header>
+
+    <nav>
+        <a href="#higiene">Higiene</a>
+        <a href="#alimentacao">Alimentação</a>
+        <a href="#saude">Saúde</a>
+    </nav>
+
+    <div class="hero">
+        Ame. Cuide. Proteja.
+    </div>
+
+    <section class="section" id="higiene">
+        <h2>Higiene</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Banho Regular</h3>
+                <p>Dê banho no pet com produtos apropriados e em intervalos adequados para sua raça.</p>
+            </div>
+            <div class="card">
+                <h3>Escovação</h3>
+                <p>Escovar os pelos fortalece a pele, evita nós e reduz a queda excessiva.</p>
+            </div>
+            <div class="card">
+                <h3>Ambiente Limpo</h3>
+                <p>Mantenha a caminha, brinquedos e área de descanso sempre limpos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="alimentacao">
+        <h2>Alimentação</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Ração de Qualidade</h3>
+                <p>Escolha rações adequadas para idade, porte e necessidades do seu pet.</p>
+            </div>
+            <div class="card">
+                <h3>Água Fresca</h3>
+                <p>Certifique-se de que seu pet tem água limpa e fresca disponível todo o dia.</p>
+            </div>
+            <div class="card">
+                <h3>Nada de Comida Humana!</h3>
+                <p>Muitos alimentos humanos são tóxicos para os animais. Evite oferecer restos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="saude">
+        <h2>Saúde</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Vacinas em Dia</h3>
+                <p>Vacinação é essencial para prevenir doenças graves e manter seu pet seguro.</p>
+            </div>
+            <div class="card">
+                <h3>Visita ao Veterinário</h3>
+                <p>Leve seu pet para check-ups regulares, mesmo quando parecer tudo bem.</p>
+            </div>
+            <div class="card">
+                <h3>Atividade Física</h3>
+                <p>Caminhadas e brincadeiras ajudam no bem-estar físico e emocional do seu pet.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 - Cuidados com Pets. Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
